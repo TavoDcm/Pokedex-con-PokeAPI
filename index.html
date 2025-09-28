@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet">
+    <script src="app.js" type="text/javascript" defer></script>
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- Formulario de búsqueda con botón -->
+    <form id="search-form" onsubmit="searchPokemon(event)">
+        <input type="text" name="pokemon" autocomplete="off" placeholder="Buscar Pokémon...">
+        <button type="submit">Buscar</button>
+    </form>
+
+    <!-- Botón para mostrar lista de primeros 20 -->
+     <div class="button-div">
+         <button id="show-list-btn">Mostrar primeros 20 Pokémon</button>
+     </div>
+    
+    <!-- Contenedor de la lista de 20 Pokémon -->
+    <div id="pokemon-list" class="pokemon-list hidden"></div>
+
+    <!-- Tarjeta del Pokémon -->
+    <div data-poke-card class="poke-card">
+        <div data-poke-name>Pokedex</div>
+        <div data-poke-img-container class="img-container">
+            <img data-poke-img class="poke-img" src="./poke-shadow.png"/>
+        </div>
+        <div data-poke-id></div>
+        <div data-poke-types class="poke-types"></div>
+        <div data-poke-stats class="poke-stats"></div>
+        <!-- Botón para favoritos -->
+        <button id="favorite-btn">⭐ Agregar a Favoritos</button>
+    </div>
+
+    <!-- Sección de favoritos -->
+    <h2 style="text-align:center;">Mis Favoritos</h2>
+    <div id="favorites" class="pokemon-list"></div>
+</body>
+</html>
